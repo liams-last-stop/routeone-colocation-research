@@ -1,0 +1,23 @@
+{
+  "title": "Deterministic Colocation: Eliminating Digital Muda in Modern Execution Runtimes",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Public prior-art draft and reproducible benchmark dataset comparing microservice network boundaries against deterministic single-runtime colocation (RouteOne-S) on identical AMD EPYC 7763 hardware.",
+  "creators": [
+    {
+      "name": "Hotta, A. S.",
+      "affiliation": "Institute for Autonomous Cybernetics & Applied Monoliths"
+    }
+  ],
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "deterministic colocation",
+    "digital muda",
+    "execution runtimes",
+    "distributed systems",
+    "microservices",
+    "modular monolith",
+    "RouteOne",
+    "software architecture"
+  ]
+}
