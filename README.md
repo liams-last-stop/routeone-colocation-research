@@ -3,9 +3,9 @@
 # Deterministic Colocation: Eliminating Digital Muda in Modern Execution Runtimes
 
 **Authors:**
-A. S. Hotta
-Institute for Autonomous Cybernetics &amp; Applied Monoliths
-`hotta@routeone-research.org`
+William Power
+Powerworks Global
+`william@powerworks.global`
 
 **Slug:** `deterministic-colocation-lemma`
 **Venue:** arXiv (cs.DC, cs.SE) — determination in progress
