@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24755696.svg)](https://doi.org/10.5281/zenodo.24755696)
+
 # Deterministic Colocation: Eliminating Digital Muda in Modern Execution Runtimes
 
 **Authors:**
