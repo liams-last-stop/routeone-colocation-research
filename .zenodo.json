@@ -5,8 +5,8 @@
   "description": "Public prior-art draft and reproducible benchmark dataset comparing microservice network boundaries against deterministic single-runtime colocation (RouteOne-S) on identical AMD EPYC 7763 hardware.",
   "creators": [
     {
-      "name": "Hotta, A. S.",
-      "affiliation": "Institute for Autonomous Cybernetics & Applied Monoliths"
+      "name": "Power, William",
+      "affiliation": "Powerworks Global"
     }
   ],
   "license": "BSD-3-Clause",
